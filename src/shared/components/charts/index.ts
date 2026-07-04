@@ -1,0 +1,2 @@
+// Shared charts entry
+export {}

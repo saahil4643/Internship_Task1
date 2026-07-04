@@ -1,0 +1,2 @@
+// Shared layout entry
+export {}

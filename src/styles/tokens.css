@@ -1,0 +1,31 @@
+:root {
+  /* Color tokens */
+  --brand-primary: #2C5F6F;
+  --brand-primary-hover: #234C59;
+  --brand-accent: #E8A33D;
+
+  --neutral-900: #111827;
+  --neutral-700: #374151;
+  --neutral-500: #6B7280;
+  --neutral-300: #D1D5DB;
+  --neutral-100: #F3F4F6;
+  --neutral-0: #FFFFFF;
+
+  --success: #1E8E5A;
+  --warning: #C77D18;
+  --danger: #C4392B;
+  --info: #2F6FED;
+
+  /* Chart categorical set */
+  --chart-1: #2C5F6F;
+  --chart-2: #E8A33D;
+  --chart-3: #5B8C9C;
+  --chart-4: #C4392B;
+  --chart-5: #8E6FCE;
+  --chart-6: #3FA37A;
+}
+
+/* Enable tabular figures for all numeric components globally */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

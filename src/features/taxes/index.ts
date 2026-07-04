@@ -1,0 +1,2 @@
+// taxes feature entry
+export {}

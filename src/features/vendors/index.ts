@@ -1,0 +1,2 @@
+// vendors feature entry
+export {}

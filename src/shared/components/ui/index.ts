@@ -1,0 +1,2 @@
+// Shared ui entry
+export {}

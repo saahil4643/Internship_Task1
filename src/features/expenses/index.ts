@@ -1,0 +1,2 @@
+// expenses feature entry
+export {}
